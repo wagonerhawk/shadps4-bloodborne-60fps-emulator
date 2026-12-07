@@ -1,0 +1,7 @@
+{
+  "package": "shadps4-bloodborne-60fps-emulator",
+  "target": "ShadPS4 Bloodborne PC 60/120 FPS Patch & Vulkan Build",
+  "version": "v0.7.2",
+  "arch": "x86_64",
+  "salt": "a80d32"
+}
